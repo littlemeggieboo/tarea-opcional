@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+
+    <title>La Web de Lele</title>
+
+    <style>
+        /* ESTILO GENERAL */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #fff0f5;
+            color: #444;
+            line-height: 1.7;
+        }
+
+        /* CABECERA */
+        header {
+            text-align: center;
+            background: linear-gradient(135deg, #f7a8c4, #e879a5);
+            color: white;
+            padding: 45px 20px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+        }
+
+        header h1 {
+            font-size: 42px;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            font-size: 17px;
+            margin-top: 8px;
+        }
+
+        /* CONTENEDOR DEL BLOG */
+        section {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        /* ARTÍCULOS */
+        .post {
+            background-color: white;
+            padding: 30px;
+            margin-bottom: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 18px rgba(180, 100, 130, 0.12);
+            border-left: 6px solid #e879a5;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .post:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 9px 25px rgba(180, 100, 130, 0.2);
+        }
+
+        .post h3 {
+            color: #c34f7d;
+            font-size: 23px;
+            margin-bottom: 10px;
+        }
+
+        .post small {
+            color: #999;
+            display: block;
+            margin-bottom: 18px;
+        }
+
+        .post mark {
+            background-color: #ffe0ec;
+            color: #a63d69;
+            padding: 4px 8px;
+            border-radius: 5px;
+        }
+
+        .post p {
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        /* BOTÓN LEER MÁS */
+        .post a {
+            display: inline-block;
+            background-color: #e879a5;
+            color: white;
+            text-decoration: none;
+            padding: 10px 22px;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .post a:hover {
+            background-color: #c34f7d;
+            transform: scale(1.05);
+        }
+
+        /* PIE DE PÁGINA */
+        footer {
+            text-align: center;
+            background-color: #e879a5;
+            color: white;
+            padding: 22px;
+            margin-top: 50px;
+        }
+
+        footer p {
+            font-size: 14px;
+        }
+
+        /* ADAPTACIÓN A MÓVILES */
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 32px;
+            }
+
+            .post {
+                padding: 20px;
+            }
+
+            .post h3 {
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>La Web de Lele</h1>
+        <p>Un pequeño espacio para aprender, crear y compartir ♡</p>
+    </header>
+
+    <section>
+
+        <article class="post">
+            <h3>🌸 Blog Post 1: Los primeros pasos hacia el HTML</h3>
+
+            <small>
+                <mark>Escrito por Lele Zheng · Noviembre 2026</mark>
+            </small>
+
+            <p>
+                En este trabajo he aprendido los conceptos básicos de HTML,
+                un lenguaje que se utiliza para crear y estructurar páginas web.
+                Durante las clases he aprendido a utilizar diferentes etiquetas
+                para añadir contenido a una página, como poner títulos y
+                subtítulos, escribir párrafos de texto, insertar imágenes y
+                crear enlaces a otras páginas web.
+
+                También he aprendido a organizar la información y a darle una
+                estructura a una página web para que sea más clara y fácil
+                de entender.
+
+                Gracias a estos conocimientos, he podido crear mis primeras
+                páginas web y conocer cómo funciona HTML.
+                <b>He aquí el ejemplo:</b>
+            </p>
+
+            <a href="WEB OPCIONAL.HTML">Leer más →</a>
+        </article>
+
+        <article class="post">
+            <h3>📖 Blog Post 2: La historia de Don Diego de Bernuy</h3>
+
+            <small>
+                <mark>Escrito por Lele Zheng · Noviembre 2026</mark>
+            </small>
+
+            <p>
+                En este post vamos a hablar de una breve reseña histórica
+                de Don Diego de Bernuy, destacando los aspectos más relevantes
+                de su vida, su trayectoria familiar y su importante papel
+                en la fundación y desarrollo de Benamejí, así como el legado
+                que dejó en la historia de esta localidad cordobesa.
+            </p>
+
+            <a href="DIEGO OPCIONAL.HTML">Leer más →</a>
+        </article>
+
+    </section>
+
+    <footer>
+        <p>♡ Copyright © La Web de Lele 2026 ♡</p>
+        <p>Hecho con cariño por Lele Zheng</p>
+    </footer>
+
+</body>
+</html>
+
