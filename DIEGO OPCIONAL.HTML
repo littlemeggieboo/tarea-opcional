@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+
+    <title>Don Diego de Bernuy | Historia</title>
+
+    <style>
+
+        /* ESTILO GENERAL */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Georgia, 'Times New Roman', serif;
+            background-color: #f5f0e6;
+            color: #443b30;
+            line-height: 1.8;
+        }
+
+        /* CABECERA */
+
+        header {
+            text-align: center;
+            background: linear-gradient(135deg, #493b2c, #826344);
+            color: #f8edda;
+            padding: 65px 20px;
+            border-bottom: 5px solid #c5a66b;
+        }
+
+        header .subtitulo {
+            font-size: 16px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: #e3c995;
+            margin-bottom: 15px;
+        }
+
+        header h1 {
+            font-size: 38px;
+            margin: 8px 0;
+        }
+
+        header .decoracion {
+            color: #d8bc83;
+            font-size: 25px;
+            margin-top: 15px;
+        }
+
+        /* CONTENIDO */
+
+        section {
+            max-width: 950px;
+            margin: 45px auto;
+            padding: 0 20px;
+        }
+
+        .post {
+            background-color: #fffdf8;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(70, 50, 30, 0.10);
+            border: 1px solid #e5d9c5;
+        }
+
+        /* TÍTULO DEL ARTÍCULO */
+
+        .post h3 {
+            color: #84643e;
+            font-size: 27px;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .fecha {
+            display: block;
+            text-align: center;
+            color: #a18c6e;
+            font-size: 14px;
+            margin-bottom: 35px;
+        }
+
+        mark {
+            background-color: #eee0c2;
+            color: #71532e;
+            padding: 4px 8px;
+            border-radius: 4px;
+        }
+
+        /* APARTADOS */
+
+        .post h4 {
+            color: #80603b;
+            font-size: 22px;
+            margin-top: 30px;
+            margin-bottom: 12px;
+            border-bottom: 2px solid #dfc99f;
+            padding-bottom: 7px;
+        }
+
+        .post p {
+            text-align: justify;
+            margin-bottom: 18px;
+            font-size: 16px;
+        }
+
+        /* IMAGEN */
+
+        .imagen-principal {
+            text-align: center;
+            margin: 30px 0;
+        }
+
+        .imagen-principal img {
+            max-width: 100%;
+            width: 450px;
+            border-radius: 10px;
+            border: 6px solid #eee3cf;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+        }
+
+        /* CITA */
+
+        blockquote {
+            background-color: #f1eadb;
+            border-left: 5px solid #b38b4e;
+            padding: 25px;
+            margin: 30px 0;
+            font-style: italic;
+            color: #715b3e;
+            font-size: 18px;
+            border-radius: 5px;
+            text-align: center;
+        }
+
+        /* ÁRBOL FAMILIAR */
+
+        .familia {
+            background-color: #f7f2e8;
+            padding: 25px;
+            border-radius: 10px;
+            border: 1px solid #e5d9c5;
+            margin-top: 20px;
+        }
+
+        .familia ul {
+            padding-left: 25px;
+        }
+
+        .familia li {
+            margin: 10px 0;
+            padding-left: 5px;
+        }
+
+        .familia li::marker {
+            color: #a7834c;
+        }
+
+        .familia > ul > li:first-child {
+            font-weight: bold;
+            color: #80603b;
+        }
+
+        /* ENLACES */
+
+        a {
+            color: #96703d;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a:hover {
+            color: #b58c4d;
+            text-decoration: underline;
+        }
+
+        .imagen-familia {
+            text-align: center;
+            margin: 30px 0;
+        }
+
+        .imagen-familia img {
+            max-width: 100%;
+            width: 550px;
+            border-radius: 10px;
+            border: 5px solid #e8dcc5;
+        }
+
+        /* BOTÓN VOLVER */
+
+        .volver {
+            display: block;
+            width: fit-content;
+            margin: 35px auto 5px;
+            background-color: #80603b;
+            color: white;
+            padding: 13px 28px;
+            border-radius: 25px;
+            transition: 0.3s;
+        }
+
+        .volver:hover {
+            background-color: #b18b55;
+            color: white;
+            text-decoration: none;
+            transform: translateY(-3px);
+        }
+
+        /* PIE DE PÁGINA */
+
+        footer {
+            text-align: center;
+            background-color: #493b2c;
+            color: #e8d7b6;
+            padding: 25px;
+            margin-top: 50px;
+            border-top: 4px solid #c5a66b;
+        }
+
+        footer p {
+            margin: 5px;
+            font-size: 14px;
+        }
+
+        /* MÓVILES */
+
+        @media (max-width: 600px) {
+
+            header h1 {
+                font-size: 27px;
+            }
+
+            header .subtitulo {
+                font-size: 12px;
+            }
+
+            .post {
+                padding: 22px;
+            }
+
+            .post h3 {
+                font-size: 22px;
+            }
+
+            .post h4 {
+                font-size: 20px;
+            }
+
+            .post p {
+                font-size: 15px;
+            }
+
+            blockquote {
+                font-size: 16px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- CABECERA -->
+
+    <header>
+
+        <p class="subtitulo">Historia · Patrimonio · Benamejí</p>
+
+        <h1>Adentrándonos en la historia</h1>
+
+        <h1>Don Diego de Bernuy</h1>
+
+        <p class="decoracion">❦ ───────── ❦</p>
+
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+
+    <section>
+
+        <article class="post">
+
+            <h3>La historia de Don Diego de Bernuy</h3>
+
+            <small class="fecha">
+                <mark>Escrito por Lele Zheng · Noviembre 2026</mark>
+            </small>
+
+
+            <!-- INTRODUCCIÓN -->
+
+            <h4>❦ Introducción</h4>
+
+            <p>
+                <b>Don Diego de Bernuy Orense</b> fue un importante
+                comerciante y financiero del <i>siglo XVI</i>,
+                perteneciente a una familia de origen judeoconverso
+                que consiguió acumular una gran fortuna gracias a sus
+                actividades mercantiles y financieras. Su ambición
+                no se limitaba a la riqueza, sino que también aspiraba
+                a alcanzar el reconocimiento y el prestigio de la nobleza.
+            </p>
+
+
+            <!-- HISTORIA CON BENAMEJÍ -->
+
+            <h4>❦ Su historia con Benamejí</h4>
+
+            <p>
+                En <i>1549</i> adquirió el señorío de Benamejí, en la
+                provincia de Córdoba, donde impulsó la fundación y
+                reorganización de la villa. Su proyecto consistió en
+                transformar la población en un señorío organizado,
+                promoviendo la construcción de viviendas, calles,
+                espacios públicos y diversas infraestructuras.
+                Entre sus principales iniciativas destacó el puente
+                sobre el río Genil, relacionado con la intervención
+                del arquitecto renacentista Hernán Ruiz II.
+            </p>
+
+            <p>
+                Su familia tuvo que superar las dificultades derivadas
+                de sus antecedentes judeoconversos para conseguir el
+                reconocimiento social. Para ello estableció alianzas
+                matrimoniales con importantes linajes nobiliarios y
+                elaboró genealogías destinadas a reforzar su prestigio
+                familiar.
+            </p>
+
+
+            <!-- LEGADO -->
+
+            <h4>❦ Su legado</h4>
+
+            <p>
+                Tras su muerte, su hijo <b>Diego Bernuy Barba</b>
+                heredó el señorío y continuó la trayectoria familiar,
+                aunque tuvo que afrontar importantes problemas
+                económicos. Varias generaciones después, en
+                <i>1675</i>, José Diego de Bernuy obtuvo el título
+                de marqués de Benamejí, culminando así el ascenso
+                nobiliario iniciado por su antepasado.
+            </p>
+
+            <p>
+                La importancia de Don Diego de Bernuy reside en haber
+                transformado su fortuna comercial en poder territorial
+                y prestigio social, dejando una huella fundamental
+                en la historia y el patrimonio de Benamejí. Su legado
+                constituye un ejemplo del ascenso de las grandes
+                familias de comerciantes hacia la nobleza española
+                durante el <i>siglo XVI.</i>
+            </p>
+
+
+            <!-- IMAGEN PRINCIPAL -->
+
+            <div class="imagen-principal">
+
+                <img src="DIego.jpeg"
+                alt="Imagen de Don Diego de Bernuy">
+
+            </div>
+
+
+            <!-- CITA -->
+
+            <blockquote>
+                "No basta con poseer una tierra; la grandeza está
+                en construir un lugar donde las generaciones puedan
+                vivir y prosperar."
+            </blockquote>
+
+
+            <!-- FAMILIA -->
+
+            <h4>❦ Su familia</h4>
+
+            <div class="familia">
+
+                <ul>
+
+                    <li>
+                        DON DIEGO DE BERNUY Y ORENSE DE LA MOTA
+                        con Doña Guiomar Barba de Acuña y Cuzanza
+
+                        <ul>
+
+                            <li>
+                                1. Diego de Bernuy y Barba,
+                                sucesor de la casa. Casado con
+                                Isabel Hurtado de Mendoza.
+
+                                <ul>
+                                    <li>
+                                        Íñigo de Bernuy y Mendoza,
+                                        sucesor de la casa.
+                                    </li>
+
+                                    <li>
+                                        Antonia de Bernuy.
+                                    </li>
+                                </ul>
+                            </li>
+
+                            <li>
+                                2. Hernando de Bernuy y Barba.
+                            </li>
+
+                            <li>
+                                3. Pedro Enrique Diego de Bernuy
+                                y Barba de Acuña.
+                            </li>
+
+                            <li>
+                                4. María de Bernuy y Barba.
+                            </li>
+
+                            <li>
+                                5. Catalina María Isabel de Bernuy
+                                y Barba de Acuña.
+                            </li>
+
+                            <li>
+                                6. Leonor de Bernuy y Barba.
+                            </li>
+
+                            <li>
+                                7. Juana Paula Teresa de Bernuy
+                                y Barba.
+                            </li>
+
+                            <li>
+                                8. Mariana Conrada de Bernuy
+                                y Barba.
+                            </li>
+
+                            <li>
+                                9. Guiomar Inés de Bernuy
+                                y Barba.
+                            </li>
+
+                        </ul>
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- ÁRBOL GENEALÓGICO -->
+
+            <div class="imagen-familia">
+
+                <a href="https://gw.geneanet.org/chamecu?lang=es&n=de+bernuy+barba&p=diego"
+                target="_blank" rel="noopener noreferrer">
+
+                    <img src="Don.png"
+                    alt="Árbol genealógico de Don Diego de Bernuy">
+
+                </a>
+
+                <p>
+                    <small>Haz clic en la imagen para consultar
+                    la genealogía familiar.</small>
+                </p>
+
+            </div>
+
+
+            <!-- VOLVER AL BLOG -->
+
+            <a href="blog lele.HTML" class="volver">
+                ← Volver al blog principal
+            </a>
+
+        </article>
+
+    </section>
+
+
+    <!-- PIE DE PÁGINA -->
+
+    <footer>
+
+        <p>❦ Copyright © La Web de Lele 2026 ❦</p>
+
+        <p>Historia y patrimonio de Benamejí</p>
+
+    </footer>
+
+</body>
+</html>
+

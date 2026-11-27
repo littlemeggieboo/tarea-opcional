@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mi web ♡</title>
+
+    <style>
+        /* ESTILO GENERAL */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #fff5f8;
+            color: #514650;
+            line-height: 1.7;
+        }
+
+        /* CABECERA */
+        header {
+            background: linear-gradient(135deg, #e9b6ce, #cba6d9);
+            color: white;
+            text-align: center;
+            padding: 65px 20px;
+        }
+
+        header h1 {
+            font-size: 36px;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            margin-top: 10px;
+            font-size: 17px;
+        }
+
+        /* CONTENIDO PRINCIPAL */
+        main {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background: white;
+            padding: 30px;
+            margin-bottom: 30px;
+            border-radius: 16px;
+            box-shadow: 0 5px 18px rgba(180, 130, 160, 0.12);
+        }
+
+        h2 {
+            color: #b77b9e;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #f4dce8;
+            padding-bottom: 10px;
+        }
+
+        h3, h4, h5, h6 {
+            color: #9b719e;
+            margin: 12px 0;
+        }
+
+        p {
+            margin: 12px 0;
+        }
+
+        mark {
+            background-color: #f9dce9;
+            color: #965c7d;
+            padding: 3px 6px;
+            border-radius: 5px;
+        }
+
+        blockquote {
+            background-color: #fbf0f7;
+            border-left: 5px solid #cba6d9;
+            padding: 20px;
+            margin: 20px 0;
+            font-style: italic;
+            color: #956d99;
+            border-radius: 8px;
+        }
+
+        hr {
+            border: none;
+            border-top: 1px solid #eedbe8;
+            margin: 25px 0;
+        }
+
+        /* IMÁGENES */
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 12px;
+            margin: 12px 0;
+            transition: transform 0.3s;
+        }
+
+        img:hover {
+            transform: scale(1.02);
+        }
+
+        /* ENLACES */
+        a {
+            color: #b16f98;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a:hover {
+            color: #9061a2;
+            text-decoration: underline;
+        }
+
+        /* FORMULARIO */
+        form div {
+            margin-bottom: 18px;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            color: #956d99;
+            margin-bottom: 6px;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="number"],
+        input[type="date"],
+        textarea,
+        select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #e8c9dc;
+            border-radius: 8px;
+            font-family: inherit;
+            background-color: #fffafd;
+            color: #514650;
+        }
+
+        input:focus,
+        textarea:focus,
+        select:focus {
+            outline: none;
+            border-color: #cba6d9;
+            box-shadow: 0 0 5px rgba(203, 166, 217, 0.4);
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            accent-color: #c17da5;
+            margin-right: 7px;
+        }
+
+        input[type="submit"] {
+            background-color: #c17da5;
+            color: white;
+            border: none;
+            padding: 13px 25px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 15px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #9f628d;
+            transform: translateY(-2px);
+        }
+
+        /* LISTAS */
+        ol, ul {
+            padding-left: 25px;
+            margin: 15px 0;
+        }
+
+        li {
+            padding: 5px;
+        }
+
+        li::marker {
+            color: #c17da5;
+        }
+
+        /* TABLA */
+        .tabla-contenedor {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+            text-align: left;
+        }
+
+        th, td {
+            padding: 13px;
+            border: 1px solid #efd9e6;
+        }
+
+        thead {
+            background-color: #e9c3d8;
+            color: #704c67;
+        }
+
+        tbody tr:nth-child(even) {
+            background-color: #fff2f8;
+        }
+
+        tbody tr:hover {
+            background-color: #f8e5f0;
+        }
+
+        /* PIE DE PÁGINA */
+        footer {
+            background: linear-gradient(135deg, #e9b6ce, #cba6d9);
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 40px;
+        }
+
+        /* MÓVILES */
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 27px;
+            }
+
+            section {
+                padding: 20px;
+            }
+
+            main {
+                margin: 20px auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Mi primera web ♡</h1>
+        <p>La primera web de segundo de Bachillerato ❦</p>
+    </header>
+
+    <main>
+
+        <!-- ENCABEZADOS -->
+        <section>
+            <h2>Los encabezados de HTML</h2>
+
+            <h1>La primera web de segundo de bachillerato</h1>
+            <h2>La primera web de segundo de bachillerato</h2>
+            <h3>La primera web de segundo de bachillerato</h3>
+            <h4>La primera web de segundo de bachillerato</h4>
+            <h5>La primera web de segundo de bachillerato</h5>
+            <h6>La primera web de segundo de bachillerato</h6>
+        </section>
+
+        <!-- TEXTO -->
+        <section>
+            <h2>Textos y formatos</h2>
+
+            <p>Esto es un párrafo.</p>
+
+            <p>
+                <i>Las mates por estadística es la asignatura que
+                <mark>más suspensos tiene</mark>, mientras que inglés
+                tiene el porcentaje más alto de aprobación entre
+                los alumnos en la PAU.</i>
+            </p>
+
+            <p>
+                Aprendiendo
+                <abbr title="HyperText Markup Language">HTML</abbr>.
+            </p>
+
+            <blockquote>
+                "Amar es vivir."
+            </blockquote>
+
+            <p>Este es un párrafo más alejado.</p>
+
+            <hr>
+        </section>
+
+        <!-- IMÁGENES Y ENLACES -->
+        <section>
+            <h2>Imágenes y enlaces</h2>
+
+            <img src="Quote.jpeg" alt="Imagen con una frase">
+
+            <hr>
+
+            <a href="https://benameji.es/" target="_blank" rel="noopener noreferrer">
+                <img src="Benameji.jpg" alt="Imagen de Benamejí">
+            </a>
+
+            <p>
+                <a href="https://www.netflix.com/es"
+                target="_blank" rel="noopener noreferrer">
+                    Ir a Netflix →
+                </a>
+            </p>
+
+            <p>
+                <a href="Quote.jpg">
+                    Click aquí para ver la quote
+                </a>
+            </p>
+        </section>
+
+        <!-- FORMULARIO -->
+        <section>
+            <h2>Formulario de contacto ♡</h2>
+
+            <form>
+                <div>
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" name="Nombre"
+                    placeholder="Introduce tu nombre">
+                </div>
+
+                <div>
+                    <label for="apellido">Apellido</label>
+                    <input type="text" id="apellido" name="Apellido"
+                    placeholder="Introduce tu apellido">
+                </div>
+
+                <div>
+                    <label for="email">Correo electrónico</label>
+                    <input type="email" id="email" name="Email"
+                    placeholder="Introduce tu email">
+                </div>
+
+                <div>
+                    <label for="mensaje">Escribe tu mensaje</label>
+                    <textarea id="mensaje" name="Mensaje"
+                    placeholder="Escribe aquí tu mensaje..."></textarea>
+                </div>
+
+                <div>
+                    <label for="genero">Género</label>
+                    <select id="genero" name="Genero">
+                        <option value="Masculino">Masculino</option>
+                        <option value="Femenino">Femenino</option>
+                        <option value="None">Prefiero no decirlo</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label>Género (opción con radio)</label>
+
+                    <input type="radio" name="Genero2" value="Masculino">
+                    Masculino <br>
+
+                    <input type="radio" name="Genero2" value="Femenino">
+                    Femenino <br>
+
+                    <input type="radio" name="Genero2" value="None">
+                    Prefiero no decirlo
+                </div>
+
+                <div>
+                    <label for="edad">Edad</label>
+                    <input type="number" id="edad" name="Edad">
+                </div>
+
+                <div>
+                    <label for="cumple">Cumpleaños</label>
+                    <input type="date" id="cumple" name="Cumpleaños">
+                </div>
+
+                <div>
+                    <label for="bici">Bici</label>
+                    <input type="checkbox" id="bici" name="Bici">
+                </div>
+
+                <div>
+                    <input type="submit" value="Enviar formulario">
+                </div>
+            </form>
+        </section>
+
+        <!-- LISTAS -->
+        <section>
+            <h2>Listas ordenadas y desordenadas</h2>
+
+            <h3>Lista ordenada</h3>
+
+            <ol>
+                <li>Leonor</li>
+                <li>Yaiza</li>
+                <li>Verónica</li>
+                <li>Miguel</li>
+            </ol>
+
+            <hr>
+
+            <h3>Lista desordenada</h3>
+
+            <ul>
+                <li>A</li>
+                <li>B</li>
+                <li>C</li>
+            </ul>
+        </section>
+
+        <!-- TABLAS -->
+        <section>
+            <h2>Tablas en HTML</h2>
+
+            <div class="tabla-contenedor">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Nombre</th>
+                            <th>Teléfono</th>
+                            <th>Email</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Tom Cruise</td>
+                            <td>6666666666</td>
+                            <td>100</td>
+                        </tr>
+
+                        <tr>
+                            <td>Carmen Sevilla</td>
+                            <td>77777777</td>
+                            <td>500</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>♡ Mi primera web · Segundo de Bachillerato ♡</p>
+        <p>Hecho con cariño ❦</p>
+    </footer>
+
+</body>
+</html>
+
